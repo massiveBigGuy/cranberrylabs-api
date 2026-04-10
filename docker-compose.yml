@@ -1,0 +1,9 @@
+services:
+  api:
+    build: .
+    container_name: cranberrylabs-api
+    restart: unless-stopped
+    ports:
+      - "3100:3100"
+    env_file:
+      - .env
